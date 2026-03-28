@@ -1,5 +1,72 @@
-# Welcome to the eclipse-model-star-activity wiki!
 # ECLIPSE Project
+
+Welcome to the **ECLIPSE Project Wiki**.
+
+ECLIPSE is a scientific and computational framework for analyzing stellar light curves using the transit method, with a focus on detecting:
+- Starspots  
+- Faculae  
+- Coronal Mass Ejections (CMEs)  
+
+## 🔎 Overview
+
+The ECLIPSE project provides tools to:
+- Simulate star–planet systems and light curves  
+- Analyze stellar activity signals  
+- Fit physical models to observational data  
+
+It combines:
+- Physical modeling  
+- Signal processing (FFT, PCA)  
+- Statistical inference (MCMC)  
+
+---
+
+## 🚀 What This Project Offers
+
+- Physical modeling of star–planet systems  
+- Light curve simulation and analysis  
+- Signal processing (FFT, PCA)  
+- Statistical inference using MCMC  
+- High-performance computation with C integration  
+
+---
+
+## 🧭 Quick Navigation
+
+- 👉 [Getting Started](Getting-Started)
+- 🛠️ [Project Architecture](Project-Architecture)
+- 🔬 [Scientific Background](Scientific-Background)
+- ⚙️ [Modeling Engine](Modeling-Engine-(ECLIPSE))
+- 📊 [Signal Processing](Signal-Processing-(FFT-&-PCA))
+- 🔁 [MCMC Engine](MCMC-Engine)
+- 📦 [Data Pipeline](Data-Pipeline)
+
+---
+
+## 🌌 Main Scientific Target
+
+- Star: **HD189733A**  
+- Planet: **HD189733Ab**
+
+---
+
+## 📌 Project Origins
+
+- Model: Valio (2003)  
+- Python Refactor: Beatriz Duque  
+- MCMC + Parallelization: Pinho, Duque, Valio  
+
+---
+
+## 💡 Philosophy
+
+ECLIPSE bridges:
+- Astrophysics  
+- Data Science  
+- High-performance computing  
+
+Designed for both **research** and **exploratory analysis**.
+
 
 Welcome to the **ECLIPSE Project Wiki**.
 
@@ -26,17 +93,7 @@ The project is based on the **ECLIPSE model** (Valio, 2003), later refactored in
 
 ---
 
-## 🔎 Overview
 
-The ECLIPSE project provides tools to:
-- Simulate star–planet systems and light curves  
-- Analyze stellar activity signals  
-- Fit physical models to observational data  
-
-It combines:
-- Physical modeling  
-- Signal processing (FFT, PCA)  
-- Statistical inference (MCMC)  
 
 ---
 
