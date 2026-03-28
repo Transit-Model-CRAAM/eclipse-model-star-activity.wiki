@@ -7,7 +7,8 @@ Simulates the photometric effect of a planet transiting a star.
 ## 🌟 Components
 
 - Stellar disk  
-- Limb darkening  
+- Limb darkening 
+- Limb lengthening
 - Starspots  
 - Faculae  
 - Planet  
@@ -26,10 +27,3 @@ Simulates the photometric effect of a planet transiting a star.
 - Reproduce observed signals  
 - Isolate physical phenomena  
 - Enable controlled simulations  
-
----
-
-## ⚠️ Considerations
-
-- Degeneracy between parameters  
-- Sensitivity to noise  
