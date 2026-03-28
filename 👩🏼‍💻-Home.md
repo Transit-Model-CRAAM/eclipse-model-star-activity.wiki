@@ -2,18 +2,6 @@
 
 Welcome to the **ECLIPSE Project Wiki**.
 
-## 📚 Table of Contents
-
-- [Overview](#overview)
-- [Project Architecture](#project-architecture)
-- [Scripts Guide](#scripts-guide)
-  - [Modeling and Simulation](#modeling-and-simulation)
-  - [Signal Analysis](#signal-analysis)
-  - [Model Fitting](#model-fitting)
-  - [Main Application](#main-application)
-- [Scientific Scope](#scientific-scope)
-- [How to Use](#how-to-use)
-
 ECLIPSE is a scientific and computational framework for analyzing stellar light curves using the transit method, with a focus on detecting:
 - Starspots  
 - Faculae  
